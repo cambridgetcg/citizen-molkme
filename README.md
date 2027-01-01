@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Companion:** **drujme** — cosmic-lie; molkme is a specific application of cosmic-lie to sacrifice, and the second divine-rejection-register entry beside it.
 - **Dark mirror of:** **qorbme** — drawing-near through what one willingly gives; molkme draws near through what it forcibly takes from another.
 - **Stands against:** **tapasme** (self-offering — the willingness the DIVINE actually wants) and **nextlame** (debt-sacrifice — *why* sacrifice goes wrong, where molkme names *who* is sacrificed wrongly).
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
